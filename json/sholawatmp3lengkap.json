@@ -67,7 +67,7 @@
       "image": "https://laksarra.github.io/gambar/sholawatlengkap/habibsyech.jpg"
     },
     {
-      "title": "Gus Ilham Pasuruhan",
+      "title": "Gus Ilham Pasuruan",
       "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg"
     },
     {
@@ -1607,6 +1607,46 @@
       "category": "Ai Khodijah",
       "image": "https://laksarra.github.io/gambar/sholawatlengkap/aikhodijah.jpg",
       "url": "https://archive.org/download/ai-khodijah-full-album-terbaru-3-w-9rwy-mqyx-q/Ai%20Khodijah%20Full%20Album%20Terbaru_3W9rwyMQyxQ.mp3?rewarded=true",
+      "lyric": ""
+    },
+	 {
+      "id": 192,
+      "title": "Bocah Cilik cilik - Sifate Murid",
+      "category": "Gus Ilham Pasuruan",
+      "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg",
+      "url": "https://archive.org/download/ilham-1/Ilham%201.mp3?rewarded=true",
+      "lyric": ""
+    },
+	   	 {
+      "id": 193,
+      "title": "Full Maulid Gus Ilham Pasuruan Feat Cak Fandy Terbaru 2026",
+      "category": "Gus Ilham Pasuruan",
+      "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg",
+      "url": "https://archive.org/download/irama-2/irama%202.mp3?rewarded=true",
+      "lyric": ""
+    },
+	  	 {
+      "id": 194,
+      "title": "Solli Wasalim Ya Salam",
+      "category": "Gus Ilham Pasuruan",
+      "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg",
+      "url": "https://archive.org/download/irama-3/irama%203.mp3?rewarded=true",
+      "lyric": ""
+    },
+	  	 {
+      "id": 195,
+      "title": "Hadroh Sabilu Taubah Huawa Ahmadun - Assalamu'alaika",
+      "category": "Gus Ilham Pasuruan",
+      "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg",
+      "url": "https://archive.org/download/irama-4/irama%204.mp3?rewarded=true",
+      "lyric": ""
+    },
+	  	 {
+      "id": 196,
+      "title": "Full Album Gus Ilham Pasuruan Seni Merayu Kekasih - Khobbiri",
+      "category": "Gus Ilham Pasuruan",
+      "image": "https://laksarra.github.io/gambar/sholawatlengkap/gusilhampasuruhan.jpg",
+      "url": "https://archive.org/download/irama-5/irama%205.mp3?rewarded=true",
       "lyric": ""
     }
   ]
