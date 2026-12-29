@@ -82,52 +82,84 @@
   "songs": [
   {
       "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+      "title": "AFTERSHOCK STADIUM BREAKBEAT",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/AFTERSHOCK%20STADIUM%20BREAKBEAT.mp3?rewarded=true",
       "lyric": ""
     },
-{
-      "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+  {
+      "id": 2,
+      "title": "ALWAYS LOVING YOU STADIUM BREAKBEAT",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/ALWAYS%20LOVING%20YOU%20STADIUM%20BREAKBEAT.mp3?rewarded=true",
       "lyric": ""
     },
-{
-      "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+  {
+      "id": 3,
+      "title": "AN ANGEL'S LOVE STADIUM BREAKBEAT",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/AN%20ANGEL%27S%20LOVE%20STADIUM%20BREAKBEAT.mp3?rewarded=true",
       "lyric": ""
     },
-{
-      "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+  {
+      "id": 4,
+      "title": "ARIANA GRANDE - BYE",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/Ariana%20Grande%20-%20bye%20%5BAltare%20Remix%5D.mp3?rewarded=true",
       "lyric": ""
     },
-{
-      "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+  {
+      "id": 5,
+      "title": "ARIANA GRANDE - BYE X INTO YOU",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/Ariana%20Grande%20-%20bye%20x%20Into%20You%20%5BAltare%20Remix%5D%20_%20Extended%20Remix.mp3?rewarded=true",
       "lyric": ""
     },
-{
-      "id": 1,
-      "title": "DJ AMNESIA AL GHAZALI _ SIAPAKAH DIA BERSAMAMU BUKANKAH DIRIKU INI MASIH KEKASIHMU",
+  {
+      "id": 6,
+      "title": "ATLANTIS - BASSLINE BOUNCE",
       "category": "Playlist 1",
       "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
-      "url": "https://archive.org/download/irama-2_202612/Irama%201.mp3?rewarded=true",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/Atlantis%20-%20Bassline%20Bounce.mp3?rewarded=true",
       "lyric": ""
-    }
+    },
+  {
+      "id": 7,
+      "title": "BLACK HOLE STADIUM BREAKBEAT",
+      "category": "Playlist 1",
+      "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/BLACK%20HOLE%20STADIUM%20BREAKBEAT.mp3?rewarded=true",
+      "lyric": ""
+    },
+  {
+      "id": 8,
+      "title": "BREAKBEAT BAILAR - THIS I VOW ",
+      "category": "Playlist 1",
+      "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/BREAKBEAT%20BAILAR%20_%20THIS%20I%20VOW%20_%20REMIX%20DJ%20TELOOR.mp3?rewarded=true",
+      "lyric": ""
+    },
+  {
+      "id": 9,
+      "title": "BREAKBEAT CONCRETE ANGEL SLOW REVERB 2026",
+      "category": "Playlist 1",
+      "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/BREAKBEAT%20CONCRETE%20ANGEL%20SLOW%20REVERB%202026_%20LIRIK%20CONCRETE%20ANGEL%20VIRAL%20TIKTOK%20_%20DJ%20TELOOR.mp3?rewarded=true",
+      "lyric": ""
+    },
+  {
+      "id": 10,
+      "title": "BE AS ONE X DREAMS",
+      "category": "Playlist 1",
+      "image": "https://laksarra.github.io/gambar/kumpulanlagudjlengkap/playlist1.jpg",
+      "url": "https://archive.org/download/ariana-grande-bye-x-into-you-altare-remix-extended-remix/Be%20As%20One%20X%20Dreams%20%5BReyLimitless%20Breakbeat%20Remix%5D.mp3?rewarded=true",
+      "lyric": ""
+    },
   ]
 }
 
